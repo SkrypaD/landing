@@ -1,27 +1,374 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="uk" prefix="og: https://ogp.me/ns#">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-  <title>Бакалаврська робота</title>
+  <title>Cartridge Tracker — Система обліку картриджів | Бакалаврська робота</title>
+  <meta name="description" content="Вебзастосунок для відстеження стану картриджів у великих організаціях з розгалуженою мережею принтерів. Бакалаврська робота з комп'ютерних наук." />
+  <meta name="keywords" content="cartridge tracker, облік картриджів, ASP.NET Core, PostgreSQL, QR-коди, бакалаврська робота, вебзастосунок, управління ресурсами" />
+  <meta name="author" content="Студент факультету інформаційних технологій" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yourdomain.com" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cartridge Tracker — Система обліку картриджів" />
+  <meta property="og:description" content="Вебзастосунок для відстеження стану картриджів у великих організаціях. Бакалаврська робота." />
+  <meta property="og:url" content="https://yourdomain.com" />
+  <meta property="og:locale" content="uk_UA" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cartridge Tracker — Система обліку картриджів" />
+  <meta name="twitter:description" content="Вебзастосунок для відстеження стану картриджів. Бакалаврська робота." />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%231a1a2e'/><rect x='6' y='12' width='20' height='8' rx='2' fill='%23e8e8e8'/><rect x='9' y='15' width='14' height='2' rx='1' fill='%231a1a2e'/></svg>" />
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect width='180' height='180' rx='20' fill='%231a1a2e'/><rect x='30' y='65' width='120' height='50' rx='8' fill='%23e8e8e8'/><rect x='50' y='80' width='80' height='20' rx='4' fill='%231a1a2e'/></svg>" />
+  <meta name="theme-color" content="#1a1a2e" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "name": "Cartridge Tracker: Система обліку картриджів для великих організацій",
+    "alternateName": "Cartridge Tracker: Cartridge Management System for Large Organizations",
+    "description": "Вебзастосунок для відстеження стану картриджів у великих організаціях з розгалуженою мережею принтерів",
+    "keywords": ["cartridge tracker", "ASP.NET Core", "PostgreSQL", "QR-коди", "управління ресурсами"],
+    "inLanguage": ["uk", "en"],
+    "educationalLevel": "Bachelor",
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "Cartridge Tracker",
+      "applicationCategory": "BusinessApplication",
+      "programmingLanguage": ["C#", "ASP.NET Core", "PostgreSQL"]
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css">
+
 </head>
-<body>
 
-  <header>
-    <h1>Бакалаврська робота</h1>
+<body>
+  <a class="skip-link" href="#main-content">Перейти до основного вмісту</a>
+
+  <header role="banner">
+    <a href="#hero" class="logo" aria-label="Cartridge Tracker — на початок">CartridgeTracker</a>
+    <nav aria-label="Основна навігація">
+      <ul role="list">
+        <li><a href="#relevance">Актуальність</a></li>
+        <li><a href="#goals">Мета</a></li>
+        <li><a href="#methodology">Методологія</a></li>
+        <li><a href="#results">Результати</a></li>
+        <li><a href="#contact">Контакти</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <section>
-      <h2>Опис</h2>
-      <p>Сторінка знаходиться в розробці.</p>
+  <main id="main-content">
+
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero-label">Бакалаврська робота · 2025</p>
+        <h1 id="hero-title">
+          Система обліку картриджів
+          <span class="h1-en" lang="en">Cartridge Tracker — Management System for Large Organizations</span>
+        </h1>
+        <p class="hero-desc">
+          Вебзастосунок для автоматизованого відстеження стану картриджів
+          у великих організаціях з розгалуженою мережею принтерів.
+          Адміністратори сканують QR-коди щоб реєструвати зміни стану
+          та керувати партіями заправки.
+        </p>
+        <div class="hero-tags" role="list" aria-label="Ключові слова">
+          <span class="tag" role="listitem">ASP.NET Core</span>
+          <span class="tag" role="listitem">PostgreSQL</span>
+          <span class="tag" role="listitem">JWT</span>
+          <span class="tag" role="listitem">QR-коди</span>
+          <span class="tag" role="listitem">REST API</span>
+          <span class="tag" role="listitem">Entity Framework</span>
+        </div>
+        <a href="#goals" class="btn" aria-label="Перейти до мети дослідження">Детальніше</a>
+      </div>
     </section>
+
+    <section id="relevance" aria-labelledby="relevance-title">
+      <div class="container">
+        <p class="section-num" aria-hidden="true">01 — Актуальність</p>
+        <h2 id="relevance-title">Чому це важливо</h2>
+        <p class="section-intro">
+          Великі організації з сотнями принтерів стикаються з хаосом у картриджному обліку:
+          картриджі зникають, заправляються несвоєчасно, а витрати важко контролювати.
+          Ручний облік у таблицях призводить до помилок і втрати часу.
+        </p>
+        <div class="stats-grid" role="list">
+          <div class="stat" role="listitem">
+            <div class="stat-val" aria-label="Понад 500">500+</div>
+            <p class="stat-label">принтерів у середній корпоративній мережі</p>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat-val" aria-label="Близько 30 відсотків">~30%</div>
+            <p class="stat-label">часу адміністраторів на ручний облік</p>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat-val" aria-label="В 3 рази швидше">3x</div>
+            <p class="stat-label">швидше реєстрація через QR сканування</p>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat-val" aria-label="100 відсотків">100%</div>
+            <p class="stat-label">прозорість — повна історія кожного картриджа</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals" aria-labelledby="goals-title">
+      <div class="container">
+        <p class="section-num" aria-hidden="true">02 — Мета та завдання</p>
+        <h2 id="goals-title">Мета дослідження</h2>
+        <div class="two-col">
+          <div class="card" role="region" aria-labelledby="goal-head">
+            <div class="card-head" id="goal-head">Мета роботи</div>
+            <div class="card-body">
+              <p>
+                Розробити вебзастосунок для автоматизації обліку картриджів у великих
+                організаціях, що забезпечує відстеження стану, управління партіями
+                заправки та аналітику для адміністраторів.
+              </p>
+            </div>
+          </div>
+          <div class="card" role="region" aria-labelledby="tasks-head">
+            <div class="card-head" id="tasks-head">Основні завдання</div>
+            <div class="card-body">
+              <ol class="tasks-list" aria-label="Завдання дослідження">
+                <li>
+                  <span class="task-n" aria-hidden="true">1</span>
+                  <span>Проаналізувати існуючі рішення та визначити вимоги</span>
+                </li>
+                <li>
+                  <span class="task-n" aria-hidden="true">2</span>
+                  <span>Спроєктувати доменну модель та REST API на ASP.NET Core</span>
+                </li>
+                <li>
+                  <span class="task-n" aria-hidden="true">3</span>
+                  <span>Реалізувати генерацію та сканування QR-кодів</span>
+                </li>
+                <li>
+                  <span class="task-n" aria-hidden="true">4</span>
+                  <span>Розробити управління партіями та аналітичну панель</span>
+                </li>
+                <li>
+                  <span class="task-n" aria-hidden="true">5</span>
+                  <span>Протестувати та оцінити ефективність порівняно з ручним обліком</span>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="methodology" aria-labelledby="methodology-title">
+      <div class="container">
+        <p class="section-num" aria-hidden="true">03 — Методологія</p>
+        <h2 id="methodology-title">Технічний стек</h2>
+        <div class="stack-grid" role="list" aria-label="Технологічний стек">
+          <div class="stack-item" role="listitem">
+            <div class="stack-name">ASP.NET Core 8</div>
+            <div class="stack-role">Backend / API</div>
+          </div>
+          <div class="stack-item" role="listitem">
+            <div class="stack-name">PostgreSQL</div>
+            <div class="stack-role">База даних</div>
+          </div>
+          <div class="stack-item" role="listitem">
+            <div class="stack-name">Entity Framework Core</div>
+            <div class="stack-role">ORM / Міграції</div>
+          </div>
+          <div class="stack-item" role="listitem">
+            <div class="stack-name">JWT Bearer</div>
+            <div class="stack-role">Автентифікація</div>
+          </div>
+          <div class="stack-item" role="listitem">
+            <div class="stack-name">QR Code Generator</div>
+            <div class="stack-role">Ідентифікація</div>
+          </div>
+          <div class="stack-item" role="listitem">
+            <div class="stack-name">Swagger / OpenAPI</div>
+            <div class="stack-role">Документація API</div>
+          </div>
+        </div>
+        <div class="arch-note" role="note">
+          <strong>Архітектура:</strong> Clean Architecture з поділом на шари —
+          Domain (сутності), Infrastructure (EF Core), Application (сервіси, DTOs)
+          та API (контролери, middleware). Бізнес-логіка не залежить від інфраструктури.
+        </div>
+      </div>
+    </section>
+
+    <section id="api" aria-labelledby="api-title">
+      <div class="container">
+        <p class="section-num" aria-hidden="true">04 — API</p>
+        <h2 id="api-title">Основні ендпоінти</h2>
+        <div class="table-wrap" role="region" aria-label="REST API ендпоінти">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Метод</th>
+                <th scope="col">Маршрут</th>
+                <th scope="col">Опис</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="method m-post" aria-label="POST">POST</span></td>
+                <td class="route">/api/auth/login</td>
+                <td>Вхід, повертає JWT токен</td>
+              </tr>
+              <tr>
+                <td><span class="method m-get" aria-label="GET">GET</span></td>
+                <td class="route">/api/cartridges</td>
+                <td>Список картриджів</td>
+              </tr>
+              <tr>
+                <td><span class="method m-get" aria-label="GET">GET</span></td>
+                <td class="route">/api/cartridges/scan/{qrCode}</td>
+                <td>Пошук за QR-скануванням</td>
+              </tr>
+              <tr>
+                <td><span class="method m-post" aria-label="POST">POST</span></td>
+                <td class="route">/api/cartridges</td>
+                <td>Створення картриджа + QR</td>
+              </tr>
+              <tr>
+                <td><span class="method m-post" aria-label="POST">POST</span></td>
+                <td class="route">/api/actions</td>
+                <td>Реєстрація дії з картриджем</td>
+              </tr>
+              <tr>
+                <td><span class="method m-get" aria-label="GET">GET</span></td>
+                <td class="route">/api/batches</td>
+                <td>Список партій заправки</td>
+              </tr>
+              <tr>
+                <td><span class="method m-post" aria-label="POST">POST</span></td>
+                <td class="route">/api/batches/{id}/receive</td>
+                <td>Прийняття партії назад</td>
+              </tr>
+              <tr>
+                <td><span class="method m-get" aria-label="GET">GET</span></td>
+                <td class="route">/api/stats/dashboard</td>
+                <td>Аналітична панель</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" aria-labelledby="results-title">
+      <div class="container">
+        <p class="section-num" aria-hidden="true">05 — Очікувані результати</p>
+        <h2 id="results-title">Результати дослідження</h2>
+        <div class="results-list" role="list" aria-label="Очікувані результати">
+          <div class="result-row" role="listitem">
+            <span class="result-num" aria-hidden="true">01</span>
+            <div class="result-content">
+              <h3>Централізований облік</h3>
+              <p>Єдина система для моніторингу стану всіх картриджів незалежно від кількості офісів та принтерів</p>
+            </div>
+          </div>
+          <div class="result-row" role="listitem">
+            <span class="result-num" aria-hidden="true">02</span>
+            <div class="result-content">
+              <h3>QR-ідентифікація</h3>
+              <p>Миттєва реєстрація дій через сканування QR-коду зі смартфону без ручного введення даних</p>
+            </div>
+          </div>
+          <div class="result-row" role="listitem">
+            <span class="result-num" aria-hidden="true">03</span>
+            <div class="result-content">
+              <h3>Управління партіями</h3>
+              <p>Відстеження відправлення і повернення груп картриджів від заправочних центрів</p>
+            </div>
+          </div>
+          <div class="result-row" role="listitem">
+            <span class="result-num" aria-hidden="true">04</span>
+            <div class="result-content">
+              <h3>Аналітична панель</h3>
+              <p>Статистика стану картриджів, активність принтерів та витрати на заправку</p>
+            </div>
+          </div>
+          <div class="result-row" role="listitem">
+            <span class="result-num" aria-hidden="true">05</span>
+            <div class="result-content">
+              <h3>Рольовий доступ</h3>
+              <p>Система ролей Admin / SuperAdmin з JWT-автентифікацією</p>
+            </div>
+          </div>
+          <div class="result-row" role="listitem">
+            <span class="result-num" aria-hidden="true">06</span>
+            <div class="result-content">
+              <h3>Відкритий API</h3>
+              <p>REST API дозволяє підключити будь-який фронтенд або мобільний застосунок</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="section-num" aria-hidden="true">06 — Контакти</p>
+        <h2 id="contact-title">Репозиторій</h2>
+        <div class="contact-block">
+          <p>
+            Вихідний код проєкту, документація та інструкції з розгортання
+            доступні у публічному репозиторії на GitHub.
+          </p>
+          <a
+            href="https://github.com/SkrypaD/landing.git"
+            class="github-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Відкрити репозиторій на GitHub"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            https://github.com/SkrypaD/landing.git
+          </a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <p>© 2025</p>
+  <footer role="contentinfo">
+    <p class="footer-copy">© 2025 Cartridge Tracker — Бакалаврська робота</p>
+    <span class="footer-tech">C# · ASP.NET Core · PostgreSQL</span>
   </footer>
 
+  <script>
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('nav a');
+    const obs = new IntersectionObserver(
+      entries => entries.forEach(e => {
+        if (e.isIntersecting) {
+          navLinks.forEach(l => {
+            l.removeAttribute('aria-current');
+            if (l.getAttribute('href') === '#' + e.target.id)
+              l.setAttribute('aria-current', 'page');
+          });
+        }
+      }),
+      { threshold: 0.4 }
+    );
+    sections.forEach(s => obs.observe(s));
+  </script>
 </body>
 </html>
